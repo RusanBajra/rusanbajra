@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202923"/>
+      <stop offset="1" stop-color="#101713"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7ff73"/>
+      <stop offset="1" stop-color="#a8e64c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="16.25" fill="none" stroke="#d7ff73" stroke-opacity=".25" stroke-width="1.5"/>
+  <path d="M10 45 C17 14 47 8 55 23" fill="none" stroke="#d7ff73" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="54.5" cy="22.5" r="2.8" fill="#d7ff73"/>
+  <text x="10.5" y="43.5" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="-2" fill="#f5f3e9">R</text>
+  <text x="31" y="47" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" letter-spacing="-2" fill="url(#lime)">B</text>
+  <path d="M11 51.5h42" stroke="#d7ff73" stroke-opacity=".65" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
